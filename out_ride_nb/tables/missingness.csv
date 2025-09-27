@@ -1,0 +1,22 @@
+column,dtype,missing_pct
+Incomplete Rides Reason,object,94.0
+Incomplete Rides,float64,94.0
+Cancelled Rides by Customer,float64,93.0
+Reason for cancelling by Customer,object,93.0
+Driver Cancellation Reason,object,82.0
+Cancelled Rides by Driver,float64,82.0
+Customer Rating,float64,38.0
+Driver Ratings,float64,38.0
+Ride Distance,float64,32.0
+Booking Value,float64,32.0
+Payment Method,object,32.0
+Avg CTAT,float64,32.0
+Avg VTAT,float64,7.0
+Time,object,0.0
+Drop Location,object,0.0
+Pickup Location,object,0.0
+Vehicle Type,object,0.0
+Customer ID,object,0.0
+Booking Status,object,0.0
+Booking ID,object,0.0
+Date,object,0.0
